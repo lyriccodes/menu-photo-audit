@@ -1,5 +1,13 @@
 # menu-photo-audit
 
+## how to run
+
+From the root, run:
+
+```bash
+java Main.java
+```
+
 ## expected results
 
 | Menu Item | Expected Results |
